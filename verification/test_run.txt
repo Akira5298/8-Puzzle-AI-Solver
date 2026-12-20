@@ -1,0 +1,12 @@
+test_dfs_and_limits (test_puzzle.PuzzleTests.test_dfs_and_limits) ... ok
+test_heuristics (test_puzzle.PuzzleTests.test_heuristics) ... ok
+test_linear_conflict (test_puzzle.PuzzleTests.test_linear_conflict) ... ok
+test_moves (test_puzzle.PuzzleTests.test_moves) ... ok
+test_optimal_costs (test_puzzle.PuzzleTests.test_optimal_costs) ... ok
+test_validation (test_puzzle.PuzzleTests.test_validation) ... ok
+test_validation_messages (test_puzzle.PuzzleTests.test_validation_messages) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 6.237s
+
+OK

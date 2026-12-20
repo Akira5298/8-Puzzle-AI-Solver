@@ -1,0 +1,5 @@
+Python: 3.9.6
+OS: macOS-26.6.2-arm64-arm-64bit
+CPU: arm
+Repeats: 5
+Timing includes validation, search and reconstruction; excludes verification and printing.
