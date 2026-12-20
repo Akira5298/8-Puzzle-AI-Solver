@@ -243,8 +243,3 @@ Possible extensions include IDA*, pattern database heuristics, larger puzzles an
 ## Technical Report
 
 The [technical report](docs/Technical_Report.pdf) describes the problem formalisation, environment design, search algorithms, implementation, experimental results, logical reasoning and critical evaluation.
-
-## Author
-
-**Akira A. C. Fukutomi**  
-[GitHub](https://github.com/Akira5298) · [Portfolio](https://akirafukutomi.com)
